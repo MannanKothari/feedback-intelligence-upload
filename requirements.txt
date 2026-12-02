@@ -1,0 +1,8 @@
+streamlit>=1.40
+pandas>=2.0
+plotly>=5.18
+vaderSentiment>=3.3.2
+reportlab>=4.0
+pdfplumber>=0.11
+openpyxl>=3.1
+xlrd>=2.0
